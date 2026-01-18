@@ -1,0 +1,256 @@
+/* ================= RESET E BASE ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ================= HEADER ================= */
+/* Header fixo usando position: sticky */
+.header {
+    position: sticky;
+    top: 0;
+    background: #111;
+    color: #fff;
+    z-index: 1000;
+}
+
+.header-content {
+    display: flex; /* Flexbox para alinhar logo, menu e carrinho */
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-size: 24px;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-list a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-list a:hover {
+    color: #00b7ff;
+}
+
+.menu-toggle {
+    display: none;
+}
+/*========== IMAGEM DE FUNDO =======   */
+
+/* video fundo */ 
+.bg-video {
+  position: ;       /* fica como fundo */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.bg-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;     /* cobre a tela toda */
+}
+
+
+.fundo { 
+  background-image: url();
+  background-size: cover;      /* cobre toda a área */
+  background-position: center; /* centraliza a imagem */
+  background-attachment: scroll;
+  height: 100vh;               /* altura da tela */
+  
+}
+
+/* ================= HERO ================= */
+
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #fff;
+    color: #0066ff;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: transform 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* ================= SEÇÕES ================= */
+.section {
+    padding: 60px 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+/* ================= PRODUTOS ================= */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    position: relative;
+  
+}
+.product-card img {
+    width: 100%;
+    transition: transform 0.4s ease;
+}
+.product-card:hover img {
+    transform: scale(1.1);
+}
+
+.price {
+    color: #0066ff;
+    font-weight: bold;
+}
+
+.price.old {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.product-card button {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    background: #0066ff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Selo de promoção */
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: red;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background: #111;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ================= RESPONSIVIDADE ================= */
+/* Tablet */
+@media (max-width: 768px) {
+    .nav-list {
+        display: none;
+        flex-direction: column;
+        background: #111;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        padding: 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        color: #fff;
+        font-size: 22px;
+    }
+}
+/* SOBRE */ 
+.sobre {
+  padding: 60px 20px;
+  background-color: #f8f9fa;
+}
+
+.sobre-container {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.sobre h2 {
+  font-size: 28px;
+  color: #0d6efd;
+  margin-bottom: 20px;
+}
+
+.sobre p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+@media (max-width: 600px) {
+  .sobre-container {
+    padding: 25px;
+  }
+
+  .sobre h2 {
+    font-size: 22px;
+  }
+
+  .sobre p {
+    font-size: 15px;
+  }
+}
+/* =====BOTAO ====*/ 
+
+button {
+  width: 100%;
+  padding: 14px;
+  background-color: #0d6efd;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #084298;
+}
+

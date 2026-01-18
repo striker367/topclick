@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>TopClick - Loja Online</title>
+
+    <!-- Fonte Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<!-- Header fixo no topo com navegação principal -->
+<header class="header">
+    <div class="container header-content">
+        <!-- Logo da loja -->
+        <h1 class="logo">TopClick</h1>
+
+        <!-- Menu de navegação -->
+        <!-- Flexbox é usado para alinhar os itens horizontalmente -->
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="http://127.0.0.1:3000/.vscode/produtos/produt.html?serverWindowId=df43bae0-3432-4bfc-8ea4-09b0b0ef29a7">Produtos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="http://127.0.0.1:3000/.vscode/sobre/sobre.html?serverWindowId=1f47ee74-a78c-49f9-806f-e51cf77dac32">Contato</a></li>
+            </ul>
+        </nav>
+
+        <!-- Ícone do carrinho -->
+        <div class="cart">
+            🛒 <span id="cart-count">0</span>
+        </div>
+
+        <!-- Botão menu mobile -->
+        <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+</header>
+
+<!-- ================= HERO / BANNER ================= -->
+<!-- Banner principal para destaque de promoções -->
+ <section class="hero" id="inicio">
+
+<div class="bg-video">
+  <video autoplay muted loop playsinline>
+    <source src="Top Click.mp4" type="video/mp4">
+
+    <div class="hero-content">
+        <h2>Produtos em destaques</h2>
+        <p>Os produtos que estao em alta</p>
+        <a href="#produtos" class="btn">Ver Produtos</a>
+    </div>
+  </video>
+</div>
+</section>
+
+<!-- ================= PRODUTOS ================= -->
+<section class="section" id="produtos">
+    <h2 class="section-title">Destaques</h2>
+
+    <!-- Grid responsivo de produtos -->
+    <div class="products">
+        <!-- Card de produto -->
+        <div class="product-card">
+          <a href="https://s.shopee.com.br/5L5jnz2ovJ"> 
+            <img src="imgfura.webp" alt="Produto">
+            </a>
+            <h3>Parafusadeira Furadeira Sem Fio</h3>
+            <p class="price old">R$524,21</p>
+            <p class="price">R$95,83</p>
+            <p>Parafusadeira Furadeira Sem Fio Com Completo Acessórios Caixa de Papelão Bivolt.
+
+</p>
+            <button onclick="window.open('https://s.shopee.com.br/5L5jnz2ovJ', '_blank')">Comprar</button>
+        </div>
+
+        <div class="product-card promo">
+            <!-- Selo de promoção -->
+            <span class="badge">Promoção</span>
+              <a href="https://s.shopee.com.br/1gCRSn4OlN"> 
+            <img src="imgmoch.webp" alt="Produto">
+              </a>
+            <h3>Kit Material Escolar Feminino </h3>
+            <p class="price old">R$ 297,99</p>
+            <p class="price">R$89,70</p>
+            <p>Kit Material Escolar Feminino Completo Com Sem Mochila Escolar Feminina Estojo Escolar Feminino Rosa
+
+    </p>
+            <button onclick="window.open('https://s.shopee.com.br/1gCRSn4OlN', '_blank')">Comprar</button>
+        </div>
+
+        <div class="product-card">
+             <a href="https://s.shopee.com.br/8V2lbt0JwW    "> 
+            <img src="imgvdg.webp" alt="Produto">
+             </a>
+            <h3>Videogame Stick</h3>
+            <p class="price old">R$ 299,99</p>
+            <p class="price">R$ 90,99</p>
+            <p>Videogame Stick 4K 64gb 2 Controles Sem Fio Console Portatil Jogos Retro Antigo</p>
+            <button onclick="window.open('https://s.shopee.com.br/8V2lbt0JwW', '_blank')">Comprar</button>
+        </div>
+    </div>
+</section>
+<!-- ================= SOBRE ================= -->
+
+<section class="sobre" id="sobre">
+  <div class="sobre-container">
+    <h2>Sobre a TopClick</h2>
+    <p>
+      A <strong>TopClick</strong> é uma empresa que atua como afiliada,
+      especializada em selecionar e indicar os melhores produtos disponíveis
+      no mercado digital.
+    </p>
+    <p>
+      Nosso objetivo é facilitar sua decisão de compra, filtrando opções
+      confiáveis, com boa reputação e real valor para o cliente, garantindo
+      mais segurança e praticidade.
+    </p>
+  </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="footer-content">
+        <p>© 2026 ShopNow - Todos os direitos reservados</p>
+        <div class="social">
+            🌐 📘 📸
+        </div>
+    </div>
+</footer>
+
+<!-- JS -->
+<script src="style.js"></script>
+</body>
+</html>
